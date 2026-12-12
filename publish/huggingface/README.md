@@ -43,6 +43,7 @@ Dataset metadata is released under **CC BY 4.0**. Attribution: WFile Editorial T
 - Website: https://wfile.org
 - Dataset page: https://wfile.org/data/
 - GitHub mirror: https://github.com/adnxx1wsx/wfile-open-data
+- Kaggle: https://www.kaggle.com/datasets/eranewsnew/wfile-asia-public-notice-dataset
 
 ## DOI
 
