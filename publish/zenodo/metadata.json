@@ -28,6 +28,11 @@
     "related_identifiers": [
       {
         "relation": "isDocumentedBy",
+        "identifier": "https://wfile.org",
+        "scheme": "url"
+      },
+      {
+        "relation": "isDocumentedBy",
         "identifier": "https://wfile.org/data/",
         "scheme": "url"
       },
