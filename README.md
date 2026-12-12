@@ -92,6 +92,14 @@ WFile summarizes public information published by government bodies and public in
 
 See https://wfile.org/en/how-we-report.html for the editorial method and https://wfile.org/en/corrections.html for corrections.
 
+## Mirrors and project links
+
+- Project homepage: https://wfile.org
+- Dataset page: https://wfile.org/data/
+- Kaggle: https://www.kaggle.com/datasets/eranewsnew/wfile-asia-public-notice-dataset
+- Hugging Face: https://huggingface.co/datasets/beijizhidayww/wfile-asia-public-notice-dataset
+- Zenodo DOI: https://doi.org/10.5281/zenodo.24503671
+
 ## License
 
 Article **metadata** in this repository is released under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0).
